@@ -1,14 +1,14 @@
 /** Edit Color here **/
  * 
 .ui-widget-header{
-	background-color:#D20000;
+	background-color:#00BFFF;
 }
 .res_name{
-	color:#D20000;
+	color:#00BFFF;
 }
 
 body {
-	background:url("img/bkd_page.webp") no-repeat fixed center center #0d0d0d;
+	background:#04080F;
 }
 
 body,input,select,button,textarea,a,td,th,tr,table,a:visited{
@@ -30,7 +30,7 @@ input[type="radio"] {
 }
 
 a:hover {
-	color:red;
+	color:#FFBF00;
 	text-decoration:none
 }
 
@@ -43,7 +43,7 @@ table table,img {
 }
 
 input, select, textarea, #userpic, input, button{
-	border:1px solid #1C1F23;
+	border:1px solid #004058;
 }
 
 td, th input, .tip {
@@ -61,7 +61,7 @@ input,button {
 }
 
 th, .ui-widget-header {
-	background-image:url("img/bkd_title.webp");
+	background:#00BFFF;
 	color:#FFF;
 	font-weight:700;
 	text-align:left
@@ -113,7 +113,7 @@ select {
 }
 
 .res_name {
-	color:red;
+	color:#00BFFF;
 	font-weight:700
 }
 
